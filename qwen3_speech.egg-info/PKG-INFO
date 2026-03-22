@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: qwen3-speech
+Version: 0.1.0
+Summary: Qwen3 Speech: ASR & TTS engines in a single package
+Author: Alibaba Qwen Team
+License: Apache-2.0
+Project-URL: Homepage, https://github.com/Qwen/Qwen3-ASR
+Project-URL: Repository, https://github.com/Qwen/Qwen3-ASR
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: transformers==4.57.6
+Requires-Dist: accelerate==1.12.0
+Requires-Dist: torch
+Requires-Dist: numpy>=1.24
+Requires-Dist: soundfile>=0.12
+Requires-Dist: librosa
+Requires-Dist: einops
+Requires-Dist: nagisa==0.2.11
+Requires-Dist: soynlp==0.0.493
+Requires-Dist: qwen-omni-utils
+Requires-Dist: sox
+Requires-Dist: onnxruntime
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.29
+Requires-Dist: pydantic>=2.0
+Requires-Dist: pydantic-settings>=2.0
+Requires-Dist: python-dotenv
+Requires-Dist: python-multipart
+Requires-Dist: pydub>=0.25
+Requires-Dist: websockets
+Requires-Dist: httpx>=0.27
+Requires-Dist: streamlit>=1.30
+Requires-Dist: streamlit-webrtc
+Requires-Dist: gradio
+Requires-Dist: flask
+Requires-Dist: pytz
+Provides-Extra: vllm
+Requires-Dist: vllm==0.14.0; extra == "vllm"

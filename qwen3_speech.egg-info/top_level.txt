@@ -1,0 +1,2 @@
+qwen_asr
+qwen_tts
