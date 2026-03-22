@@ -26,8 +26,8 @@ Qwen3-TTS と Qwen3-ASR を OpenAI 互換 API サーバとして提供するパ�
 ## 必要環境
 
 - Linux (Ubuntu 24.04 で動作確認済み)
-- Python >= 3.9
-- CUDA 対応 GPU
+- Python >= 3.12
+- ROCm,CUDA 対応 GPU
 - conda 環境推奨
 
 ## インストール
@@ -44,7 +44,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 ### 2. パッケージのインストール
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/OpenMOSE/qwen3-speech
 cd qwen3-speech
 pip install -e .
 ```
